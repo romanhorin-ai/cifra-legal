@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Политика конфиденциальности Cifra</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #fbfcfa;
+      --panel: #ffffff;
+      --text: #1b2520;
+      --muted: #53645c;
+      --line: #dbe4df;
+      --accent: #1f6f54;
+      --proof: #49677f;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height: 1.55;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    h1, h2 {
+      letter-spacing: 0;
+      line-height: 1.2;
+    }
+    h1 {
+      font-size: 34px;
+      margin: 0 0 8px;
+    }
+    h2 {
+      font-size: 22px;
+      margin: 32px 0 12px;
+    }
+    p, li {
+      font-size: 16px;
+    }
+    .meta {
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+    .notice {
+      border: 1px solid var(--line);
+      border-left: 5px solid var(--proof);
+      background: var(--panel);
+      padding: 16px 18px;
+      margin: 20px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--panel);
+      border: 1px solid var(--line);
+    }
+    th, td {
+      border-bottom: 1px solid var(--line);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+      font-size: 15px;
+    }
+    th {
+      color: var(--proof);
+      font-weight: 700;
+    }
+    code {
+      background: #eef4f0;
+      padding: 2px 5px;
+      border-radius: 4px;
+    }
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Политика конфиденциальности Cifra</h1>
+    <p class="meta">Дата версии: 2026-05-22 · Android package: <code>ru.romankhorin.cifra</code></p>
+
+    <div class="notice">
+      Cifra помогает вести крипто-портфель, импортировать операции, готовить налоговые черновики,
+      проверять качество данных и собирать proof pack. Приложение не является биржей,
+      кошельком, кастодиальным сервисом, майнингом, платёжным инструментом или сервисом
+      инвестиционных рекомендаций.
+    </div>
+
+    <h2>Какие данные обрабатываются</h2>
+    <table>
+      <thead>
+        <tr><th>Категория</th><th>Примеры</th><th>Зачем используется</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Профиль</td><td>имя/логин, статус подключения, налоговое резидентство</td><td>настройка сценария и налоговых подсказок</td></tr>
+        <tr><td>Налоговые реквизиты</td><td>ИНН, ОКТМО, год декларации</td><td>подготовка черновика 3-НДФЛ и proof pack</td></tr>
+        <tr><td>Кошельки и источники</td><td>публичные адреса, биржа/кошелёк, период покрытия</td><td>построение портфеля и сверка операций</td></tr>
+        <tr><td>Операции</td><td>дата, актив, сумма, курс, tx hash, источник</td><td>расчёт налоговой базы и объяснение цифр</td></tr>
+        <tr><td>Риски и исправления</td><td>missing cost basis, дубли, контрагенты, audit trail</td><td>повышение качества данных и подготовка к проверке</td></tr>
+        <tr><td>Технические данные</td><td>версия приложения, статус синхронизации, диагностический отчёт без PII</td><td>поддержка и стабильность</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Где хранятся данные</h2>
+    <p>В демо-режиме используются синтетические данные, которые хранятся локально на устройстве.
+    В backend-режиме данные отправляются только после явного подключения сервера и
+    аутентификации пользователя. Токены доступа хранятся в защищённом хранилище устройства.</p>
+
+    <h2>Что не отправляется</h2>
+    <p>Cifra не отправляет приватные ключи, seed-фразы, пароли кошельков, данные для подписания
+    транзакций и не выполняет операции с активами пользователя.</p>
+
+    <h2>Передача третьим лицам</h2>
+    <p>По умолчанию данные не продаются и не передаются рекламным сетям. Экспорт в PDF/CSV/XML/ZIP
+    создаётся по действию пользователя. Если пользователь передаёт proof pack консультанту или
+    бухгалтеру, ответственность за передачу лежит на пользователе.</p>
+
+    <h2>Удаление данных</h2>
+    <p>Пользователь может выйти из профиля и удалить локальные данные в приложении. Для backend-режима
+    должен быть доступен запрос удаления аккаунта и данных через экран профиля или поддержку.</p>
+
+    <h2>Контакты оператора</h2>
+    <p>Оператор: Roman Khorin / Cifra operator profile.</p>
+    <p>Канал поддержки и обработки privacy-запросов:
+    <a href="https://github.com/romanhorin-ai/cifra-legal/issues">https://github.com/romanhorin-ai/cifra-legal/issues</a>.</p>
+    <p>Публичный URL этой политики:
+    <a href="https://romanhorin-ai.github.io/cifra-legal/privacy-policy-cifra-2026-05-22.html">https://romanhorin-ai.github.io/cifra-legal/privacy-policy-cifra-2026-05-22.html</a>.</p>
+    <p>Для публичного store-релиза оператор отдельно указывает рабочий email поддержки в консоли магазина.</p>
+  </main>
+</body>
+</html>
